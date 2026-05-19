@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PAC Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Arquitectura PAC</h1>
+
+    <div class="architecture">
+
+        <!-- DASHBOARD AGENT -->
+
+        <div class="agent">
+
+            <h2>DASHBOARD AGENT</h2>
+
+            <div class="pac-container">
+
+                <!-- PRESENTATION -->
+
+                <div id="dashboard-presentation" class="pac-box">
+
+                    <h3>Presentation</h3>
+
+                    <div id="dashboardView">
+
+                        <p>
+                            Ventas del día:
+                        </p>
+
+                        <h1 id="salesValue">
+                            0
+                        </h1>
+
+                        <button onclick="increaseSales()">
+                            Registrar venta
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTROL -->
+
+                <div id="dashboard-control" class="pac-box">
+
+                    <h3>Control</h3>
+
+                    <div id="dashboardControlLog" class="console"></div>
+
+                </div>
+
+                <!-- ABSTRACTION -->
+
+                <div id="dashboard-abstraction" class="pac-box">
+
+                    <h3>Abstraction</h3>
+
+                    <div id="dashboardState" class="console"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- NOTIFICATION AGENT -->
+
+        <div class="agent">
+
+            <h2>NOTIFICATION AGENT</h2>
+
+            <div class="pac-container">
+
+                <!-- PRESENTATION -->
+
+                <div id="notification-presentation" class="pac-box">
+
+                    <h3>Presentation</h3>
+
+                    <div id="notificationView">
+
+                        <h1 id="notificationCounter">
+                            0
+                        </h1>
+
+                        <p>
+                            Notificaciones
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTROL -->
+
+                <div id="notification-control" class="pac-box">
+
+                    <h3>Control</h3>
+
+                    <div id="notificationControlLog" class="console"></div>
+
+                </div>
+
+                <!-- ABSTRACTION -->
+
+                <div id="notification-abstraction" class="pac-box">
+
+                    <h3>Abstraction</h3>
+
+                    <div id="notificationState" class="console"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="debug.js"></script>
+
+    <script src="dashboard.abstraction.js"></script>
+    <script src="dashboard.presentation.js"></script>
+    <script src="dashboard.control.js"></script>
+
+    <script src="notification.abstraction.js"></script>
+    <script src="notification.presentation.js"></script>
+    <script src="notification.control.js"></script>
+
+</body>
+
+</html>

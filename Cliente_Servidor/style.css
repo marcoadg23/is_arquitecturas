@@ -1,0 +1,194 @@
+body {
+    font-family: Arial;
+    background: #1e1e1e;
+    color: white;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.architecture {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.node {
+    width: 350px;
+    min-height: 400px;
+    background: #2c2c2c;
+    border: 5px solid #555;
+    border-radius: 16px;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s,
+        transform 0.2s,
+        background 0.2s;
+}
+
+.node h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.connection {
+    font-size: 60px;
+    color: #777;
+    transition: 0.3s;
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+}
+
+#messages {
+    flex: 1;
+    overflow-y: auto;
+    background: #181818;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.message {
+    background: #0078ff;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    animation: messageIn 0.3s ease;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #0078ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.server-content {
+    margin-top: 30px;
+    text-align: center;
+}
+
+#serverStatus {
+
+    margin-top: 20px;
+
+    padding: 20px;
+
+    background: #111;
+
+    border: 2px solid #444;
+
+    border-radius: 10px;
+
+    min-height: 120px;
+
+    font-family: monospace;
+
+    text-align: left;
+
+    overflow-y: auto;
+}
+
+.client-active {
+
+    border-color: #00bfff !important;
+
+    background: #0d2d3a !important;
+
+    box-shadow:
+        0 0 25px #00bfff,
+        0 0 50px rgba(0, 191, 255, 0.9),
+        inset 0 0 20px rgba(0, 191, 255, 0.3);
+
+    transform: scale(1.05);
+}
+
+.server-active {
+
+    border-color: #ff9500 !important;
+
+    background: #3a250d !important;
+
+    box-shadow:
+        0 0 25px #ff9500,
+        0 0 50px rgba(255, 149, 0, 0.9),
+        inset 0 0 20px rgba(255, 149, 0, 0.3);
+
+    transform: scale(1.05);
+}
+
+.connection-active {
+    color: #00ff88;
+    transform: scale(1.2);
+}
+
+@keyframes messageIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.server-log{
+
+    margin-bottom:10px;
+
+    padding:8px;
+
+    border-left:4px solid #ff9500;
+
+    background:#1b1b1b;
+
+    animation:fadeIn 0.3s ease;
+}
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

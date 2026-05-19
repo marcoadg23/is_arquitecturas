@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cliente Servidor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Arquitectura Cliente - Servidor</h1>
+
+    <div class="architecture">
+
+        <div id="client" class="node">
+
+            <h2>CLIENTE</h2>
+
+            <div class="chat">
+
+                <div id="messages"></div>
+
+                <div class="input-area">
+
+                    <input type="text" id="messageInput" placeholder="Escribe un mensaje...">
+
+                    <button onclick="sendMessage()">
+                        Enviar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="connection">
+            ➜
+        </div>
+
+        <div id="server" class="node">
+
+            <h2>SERVIDOR</h2>
+
+            <div class="server-content">
+
+                <p>Procesando requests...</p>
+
+                <div id="serverStatus">
+                    Esperando...
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="debug.js"></script>
+    <script src="database.js"></script>
+    <script src="server.js"></script>
+    <script src="client.js"></script>
+
+</body>
+
+</html>

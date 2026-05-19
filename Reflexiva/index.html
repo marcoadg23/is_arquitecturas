@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Arquitectura Reflexiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Arquitectura Reflexiva</h1>
+
+    <div class="architecture">
+
+        <div id="system" class="module">
+
+            <h2>BASE LEVEL</h2>
+
+            <div class="console">
+
+                <h3>
+                    Plataforma educativa
+                </h3>
+
+                <div id="exercise">
+
+                    8 × 7 = ?
+
+                </div>
+
+                <input type="number" id="answer" placeholder="Respuesta">
+
+                <button onclick="solveExercise()">
+                    Resolver ejercicio
+                </button>
+
+                <div id="helper"></div>
+
+                <div id="systemLog"></div>
+
+            </div>
+
+        </div>
+
+        <div id="meta" class="module">
+
+            <h2>META LEVEL</h2>
+
+            <div class="console">
+
+                <h3>
+                    Perfil de aprendizaje
+                </h3>
+
+                <div id="metaState"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="debug.js"></script>
+    <script src="meta.js"></script>
+    <script src="system.js"></script>
+
+</body>
+
+</html>

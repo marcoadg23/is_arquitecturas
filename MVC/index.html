@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MVC Web Real</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>MVC Web Clásico</h1>
+
+    <div class="architecture">
+
+        <!-- VIEW -->
+
+        <div id="view" class="layer">
+
+            <h2>VIEW</h2>
+
+            <div class="console">
+
+                <div id="viewContent">
+
+                    <h3>
+                        Esperando render inicial...
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="arrow">
+            ➜
+        </div>
+
+        <!-- CONTROLLER -->
+
+        <div id="controller" class="layer">
+
+            <h2>CONTROLLER</h2>
+
+            <div id="controllerLog" class="console"></div>
+
+        </div>
+
+        <div class="arrow">
+            ➜
+        </div>
+
+        <!-- MODEL -->
+
+        <div id="model" class="layer">
+
+            <h2>MODEL</h2>
+
+            <div id="modelLog" class="console"></div>
+
+            <table id="databaseTable">
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>TAREA</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <button onclick="loadDashboard()">
+        GET /dashboard
+    </button>
+
+    <script src="debug.js"></script>
+    <script src="model.js"></script>
+    <script src="view.js"></script>
+    <script src="controller.js"></script>
+
+</body>
+
+</html>

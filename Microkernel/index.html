@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Microkernel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Arquitectura Microkernel</h1>
+
+    <div class="architecture">
+
+        <div id="kernel" class="module">
+
+            <h2>MICROKERNEL CORE</h2>
+
+            <div class="console">
+
+                <p>
+                    Sistema base de ventas
+                </p>
+
+                <input type="number" id="saleAmount" placeholder="Monto de venta">
+
+                <button onclick="processSale()">
+                    Procesar venta
+                </button>
+
+                <div id="kernelLog"></div>
+
+            </div>
+
+        </div>
+
+        <div class="plugins">
+
+            <div id="analytics" class="module">
+
+                <h2>PLUGIN ANALYTICS</h2>
+
+                <div id="analyticsLog" class="console"></div>
+
+            </div>
+
+            <div id="loyalty" class="module">
+
+                <h2>PLUGIN LOYALTY</h2>
+
+                <div id="loyaltyLog" class="console"></div>
+
+            </div>
+
+            <div id="notifications" class="module">
+
+                <h2>PLUGIN NOTIFICATIONS</h2>
+
+                <div id="notificationsLog" class="console"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="debug.js"></script>
+    <script src="kernel.js"></script>
+
+    <script src="plugin.analytics.js"></script>
+    <script src="plugin.loyalty.js"></script>
+    <script src="plugin.notifications.js"></script>
+
+    <script src="ui.js"></script>
+
+</body>
+
+</html>

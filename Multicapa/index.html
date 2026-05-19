@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Arquitectura Multicapa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Arquitectura Multicapa</h1>
+
+    <div class="architecture">
+
+        <div id="presentation" class="layer">
+
+            <h2>PRESENTACIÓN</h2>
+
+            <div class="content">
+
+                <input type="text" id="product" placeholder="Producto" value="Laptop">
+
+                <input type="number" id="price" placeholder="Precio" value="1000">
+
+                <button onclick="buyProduct()">
+                    Comprar
+                </button>
+
+                <div id="uiResult"></div>
+
+            </div>
+
+        </div>
+
+        <div class="arrow">⬇</div>
+
+        <div id="business" class="layer">
+
+            <h2>NEGOCIO</h2>
+
+            <div id="businessLog" class="console"></div>
+
+        </div>
+
+        <div class="arrow">⬇</div>
+
+        <div id="data" class="layer">
+
+            <h2>DATOS</h2>
+
+            <div id="dataLog" class="console"></div>
+
+        </div>
+
+        <div class="arrow">⬇</div>
+
+        <div id="database" class="layer">
+
+            <h2>DATABASE</h2>
+            <table id="databaseTable">
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>PRODUCTO</th>
+                        <th>TOTAL</th>
+                    </tr>
+                </thead>
+
+                <tbody></tbody>
+
+            </table>
+
+            <div id="databaseLog" class="console"></div>
+
+        </div>
+
+    </div>
+
+    <script src="debug.js"></script>
+    <script src="database.js"></script>
+    <script src="data.js"></script>
+    <script src="business.js"></script>
+    <script src="presentation.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 30px;
+    background: #1e1e1e;
+    color: white;
+    font-family: Arial;
+}
+
+h1 {
+    text-align: center;
+}
+
+.architecture {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.agent {
+    width: 600px;
+}
+
+.agent h2 {
+    text-align: center;
+}
+
+.pac-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.pac-box {
+    background: #2b2b2b;
+    border: 5px solid #555;
+    border-radius: 16px;
+    padding: 20px;
+    transition: 0.2s;
+}
+
+.pac-box h3 {
+    margin-top: 0;
+}
+
+.console {
+    background: #111;
+    border-radius: 10px;
+    padding: 15px;
+    min-height: 120px;
+    font-family: monospace;
+}
+
+.log {
+    margin-bottom: 10px;
+    padding: 8px;
+    background: #1b1b1b;
+    border-left: 4px solid white;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #0078ff;
+    color: white;
+    cursor: pointer;
+}
+
+.presentation-active {
+    border-color: #00bfff !important;
+    background: #0d2d3a;
+    box-shadow:
+        0 0 25px #00bfff;
+}
+
+.control-active {
+    border-color: #ff9500 !important;
+    background: #3a250d;
+    box-shadow:
+        0 0 25px #ff9500;
+}
+
+.abstraction-active {
+    border-color: #32d74b !important;
+    background: #10331a;
+    box-shadow:
+        0 0 25px #32d74b;
+}
