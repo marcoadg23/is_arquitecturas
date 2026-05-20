@@ -62,16 +62,18 @@ async function processCoreSale(context){
         "Kernel publica evento"
     );
 
-    eventBus.publish(
-        "sale.completed",
-        context
-    );
-
     await debug(
         "kernel",
         "kernel",
         "Kernel finaliza"
     );
+
+    eventBus.publish(
+        "sale.completed",
+        context
+    );
+
+    
 
     addKernelLog(
         "CORE finalizado"
