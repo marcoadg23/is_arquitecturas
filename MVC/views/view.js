@@ -15,7 +15,7 @@ function renderDashboard(viewModel){
             >
 
             <button onclick="submitTask()">
-                POST /tasks/create
+                Crear tarea
             </button>
 
             <h4>
